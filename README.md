@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/zar-kha-654/daily_leetcode/tree/master/0015-3sum) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/zar-kha-654/daily_leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/zar-kha-654/daily_leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0322-coin-change](https://github.com/zar-kha-654/daily_leetcode/tree/master/0322-coin-change) |
 | [0605-can-place-flowers](https://github.com/zar-kha-654/daily_leetcode/tree/master/0605-can-place-flowers) |
 | [0739-daily-temperatures](https://github.com/zar-kha-654/daily_leetcode/tree/master/0739-daily-temperatures) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/zar-kha-654/daily_leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -98,4 +99,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/zar-kha-654/daily_leetcode/tree/master/0739-daily-temperatures) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/zar-kha-654/daily_leetcode/tree/master/0322-coin-change) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/zar-kha-654/daily_leetcode/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/zar-kha-654/daily_leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/zar-kha-654/daily_leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
